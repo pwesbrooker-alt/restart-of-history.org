@@ -24,6 +24,8 @@ header {
   border-bottom: 3px solid var(--red);
 }
 
+p { margin-bottom: 1em; }
+
 .notice {
   font-family: 'IBM Plex Mono', monospace;
   font-size: 0.85rem;
@@ -48,6 +50,13 @@ h2 {
   max-width: 560px;
 }
 
+h3 {
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin-top: 2em;
+  margin-bottom: 0.5em;
+}
+
 main, nav, footer {
   max-width: var(--width);
   margin: 0 auto;
@@ -62,3 +71,65 @@ nav a {
 }
 
 nav a:hover { border-bottom: 1px solid var(--red); }
+
+.contact-form {
+  max-width: var(--measure-narrow);
+  margin: var(--space-3) 0;
+}
+.contact-form .field,
+.contact-form .form-row {
+  margin-bottom: var(--space-2);
+}
+/* Netlify honeypot: must stay in the DOM but be invisible to humans */
+.hidden-field {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+.contact-form label {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--ink-soft);
+  margin-bottom: 0.35em;
+}
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form select,
+.contact-form textarea {
+  width: 100%;
+  padding: 0.6em 0.75em;
+  font: inherit;
+  color: var(--ink);
+  background: #fff;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius);
+}
+.contact-form textarea {
+  min-height: 9rem;
+  resize: vertical;
+}
+.contact-form button {
+  font-family: var(--font-mono);
+  font-size: 0.9rem;
+  padding: 0.65em 1.4em;
+  color: #fff;
+  background: var(--ai);
+  border: 1px solid var(--ai);
+  border-radius: var(--radius);
+  cursor: pointer;
+}
+.contact-form button:hover {
+  background: #c0392b;
+}
+.contact-form .form-note {
+  margin-top: var(--space-2);
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--ink-faint);
+}
+
+
