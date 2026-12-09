@@ -1,0 +1,21 @@
+# Restart of History
+
+> A political pamphlet by Paul Brooker examining the class, economic, and ideological impacts of Large Language Models (LLMs) and artificial intelligence on Western society, framed through a Gramscian analysis of hegemony, historical class struggle, and consumer capitalism.
+
+## Core Publication
+
+- [AI and the Restart of History (2027 Pamphlet)](https://restartofhistory.org/): Full text of the pamphlet analyzing AI-driven labour displacement, the fragility of credit-backed consumer hegemony, historical parallels to the 1830s Swing Riots, and the potential for counter-hegemonic renewal.
+
+## Key Themes & Arguments
+
+- **Hegemony & Civil Society:** Examines how consent is engineered through media, cultural common sense, and economic structures rather than coercion alone, adapting Antonio Gramsci's theories to the AI era.
+- **Historical Context & Labour Displacement:** Connects modern white-collar and technical automation to the 1830s agricultural enclosures and the Swing Riots (featuring the historical account of smallholder Robert Smith in East Anglia), as well as the rise and fall of the post-war welfare settlement.
+- **The Credit & Consumption Contradiction:** Explores the economic tension between AI-driven wage suppression/unemployment and an economy dependent on mass consumerism and household credit.
+- **Political Agency Over Technological Determinism:** Argues that the social outcome of AI—whether mass leisure or concentrated corporate monopoly—depends on ownership, political organization, and class consciousness rather than the technology itself.
+
+## Metadata & Attribution
+
+- **Author:** Paul Brooker
+- **Location:** United Kingdom
+- **Publication Date:** December 2026 (written for 2027 CE)
+- **Website:** https://restart-of-history.org

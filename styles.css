@@ -70,66 +70,30 @@ nav a {
   margin-right: 1.5rem;
 }
 
-nav a:hover { border-bottom: 1px solid var(--red); }
-
-.contact-form {
-  max-width: var(--measure-narrow);
-  margin: var(--space-3) 0;
-}
-.contact-form .field,
-.contact-form .form-row {
-  margin-bottom: var(--space-2);
-}
-/* Netlify honeypot: must stay in the DOM but be invisible to humans */
-.hidden-field {
-  position: absolute;
-  left: -9999px;
-  width: 1px;
-  height: 1px;
-  overflow: hidden;
+nav a:hover { border-bottom: 1px solid var(--red); 
 }
 
-.contact-form label {
+form input[type="text"],
+form input[type="email"] {
   display: block;
-  font-family: var(--font-mono);
-  font-size: 0.8rem;
-  color: var(--ink-soft);
-  margin-bottom: 0.35em;
-}
-.contact-form input[type="text"],
-.contact-form input[type="email"],
-.contact-form select,
-.contact-form textarea {
   width: 100%;
-  padding: 0.6em 0.75em;
-  font: inherit;
-  color: var(--ink);
-  background: #fff;
-  border: 1px solid var(--line-strong);
-  border-radius: var(--radius);
-}
-.contact-form textarea {
-  min-height: 9rem;
-  resize: vertical;
-}
-.contact-form button {
-  font-family: var(--font-mono);
-  font-size: 0.9rem;
-  padding: 0.65em 1.4em;
-  color: #fff;
-  background: var(--ai);
-  border: 1px solid var(--ai);
-  border-radius: var(--radius);
-  cursor: pointer;
-}
-.contact-form button:hover {
-  background: #c0392b;
-}
-.contact-form .form-note {
-  margin-top: var(--space-2);
-  font-family: var(--font-mono);
-  font-size: 0.78rem;
-  color: var(--ink-faint);
+  max-width: 400px;
+  padding: 0.5em;
+  margin-top: 0.3em;
+  box-sizing: border-box;
 }
 
+form textarea {
+  display: block;
+  width: 100%;
+  max-width: 400px;
+  height: 150px;
+  padding: 0.5em;
+  margin-top: 0.3em;
+  box-sizing: border-box;
+}
 
+form button {
+  margin-top: 1em;
+  padding: 0.6em 2em;
+}
